@@ -26,8 +26,11 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 
 - **Apenas HTML5 e CSS.** Nada além disso.
 - **Sem frameworks.** Nem CSS, nem JS, nem "só um CDNzinho".
-- **Sem JavaScript por enquanto.** Se um dia entrar, entra com motivo —
-  e o caos continua funcionando sem ele.
+- **JavaScript liberado a partir de 2026-12-07** (decisão do Renan),
+  ainda sem frameworks: um `script.js` enxuto, como melhoria progressiva —
+  a página continua inteira sem ele, só menos assombrada. Hoje ele cuida
+  do contador de visitas, do relógio da transmissão, do glitch ocasional
+  na tagline e do status instável do sinal.
 - **Medidas sempre dinâmicas no CSS:** `rem`, `em`, `%`, `vw`/`dvh` e
   `clamp()` — nada de `px` fixo, para o layout respirar com a tela e com
   o tamanho de fonte do usuário.
@@ -46,7 +49,8 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 
 ```
 .
-├── index.html      # a página (HTML5 semântico, sem JS)
+├── index.html      # a página (HTML5 semântico)
+├── script.js       # JS enxuto, sem frameworks (melhoria progressiva)
 ├── styles.css      # todo o visual: paleta, glitch, anos 2000
 ├── assets/         # imagens do projeto (logo, fundos, GIFs, ícones)
 │   ├── identidade-visual-lost-tokens.png   # prancha oficial (original)
