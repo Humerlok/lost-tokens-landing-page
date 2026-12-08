@@ -30,3 +30,6 @@ logo, fundos, GIFs, ícones das redes, selos anos 2000 e o que mais o caos pedir
   (1774×887, fundo transparente)
 - `referencias/` — referências visuais coletadas (não são artes oficiais
   nem entram na página; ver o README de lá)
+- `vinheta-lost-tokens.mp4` — vinheta oficial de 7s (1280×720): vórtice,
+  universo Lost Tokens, colapso e revelação da marca; entra na página com
+  `<video controls preload="none">`, sem JavaScript

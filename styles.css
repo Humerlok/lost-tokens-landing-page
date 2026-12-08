@@ -405,3 +405,11 @@ body {
   border: 3px ridge var(--magenta);
   margin-bottom: 18px;
 }
+
+.vinheta {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px ridge var(--verde-acido);
+  background: var(--preto);
+}

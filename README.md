@@ -49,6 +49,7 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 │   ├── arte-chave-lost-tokens.png/.webp    # arte principal 16:9
 │   ├── emblema-lost-tokens.png/.webp       # emblema circular (favicon)
 │   ├── logo-galinha-lost-tokens.png/.webp  # logo horizontal com a galinha
+│   ├── vinheta-lost-tokens.mp4             # vinheta oficial de 7s
 │   └── referencias/                        # referências visuais coletadas
 │   └── README.md   # convenções dos arquivos de imagem
 └── README.md       # este arquivo
