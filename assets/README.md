@@ -33,3 +33,12 @@ logo, fundos, GIFs, ícones das redes, selos anos 2000 e o que mais o caos pedir
 - `vinheta-lost-tokens.mp4` — vinheta oficial de 7s (1280×720): vórtice,
   universo Lost Tokens, colapso e revelação da marca; entra na página com
   `<video controls preload="none">`, sem JavaScript
+- `fundo-cosmico.webp` — fundo gerado para a página: nebulosa roxa,
+  estrelas e grade neon discreta (1600×1600, otimizado)
+- `divisor-neon.webp` — divisor horizontal gerado: linhas de velocidade,
+  OVNI abduzindo a vaca, pirâmides e smiley X X (1600×400)
+- `selo-em-construcao.webp` — selo gerado da galinha com placa e cone neon
+  (800×800), gira devagar no hero
+- `icone-instagram.webp`, `icone-youtube.webp`, `icone-tiktok.webp` —
+  ícones neon personalizados dos botões das redes, recortados de
+  `icones-redes-folha.webp` (a folha original gerada, guardada como fonte)

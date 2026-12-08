@@ -54,6 +54,12 @@ body {
     radial-gradient(0.0625rem 0.0625rem at 24% 45%, var(--magenta) 50%, transparent 51%),
     linear-gradient(180deg, var(--roxo-escuro) 0%, var(--preto) 55%, #2b004d 100%);
   background-attachment: fixed;
+  /* fundo cósmico gerado para o projeto, sob um véu escuro para leitura */
+  background-image:
+    linear-gradient(rgba(11, 8, 18, 0.55), rgba(11, 8, 18, 0.78)),
+    url("assets/fundo-cosmico.webp");
+  background-size: cover;
+  background-position: center top;
   color: var(--creme);
   overflow-x: clip;
   min-height: 100dvh;
@@ -243,7 +249,9 @@ body {
 }
 
 .link-card {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: clamp(0.875rem, 3vw, 1.375rem);
   text-decoration: none;
   color: var(--creme);
   overflow-x: clip;
@@ -429,4 +437,46 @@ body {
   height: auto;
   border: 0.1875rem ridge var(--verde-acido);
   background: var(--preto);
+}
+
+/* ---------- imagens geradas para o front ---------- */
+
+.divisor-neon {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.25rem 0;
+  mix-blend-mode: screen;
+}
+
+.selo-construcao {
+  display: block;
+  width: clamp(7.5rem, 32vw, 11rem);
+  height: auto;
+  margin: 0.5rem auto 1rem auto;
+  border-radius: 50%;
+  animation: girar-devagar 24s linear infinite;
+}
+
+@keyframes girar-devagar {
+  from { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+  to { transform: rotate(-4deg); }
+}
+
+.link-icon {
+  flex: 0 0 auto;
+  width: clamp(4.25rem, 20vw, 6.5rem);
+  height: auto;
+}
+
+.link-text {
+  display: block;
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .selo-construcao {
+    animation: none;
+  }
 }

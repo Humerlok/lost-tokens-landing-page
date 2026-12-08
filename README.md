@@ -56,6 +56,10 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 │   ├── emblema-lost-tokens.png/.webp       # emblema circular (favicon)
 │   ├── logo-galinha-lost-tokens.png/.webp  # logo horizontal com a galinha
 │   ├── vinheta-lost-tokens.mp4             # vinheta oficial de 7s
+│   ├── fundo-cosmico.webp                  # fundo gerado da página
+│   ├── divisor-neon.webp                   # divisor gerado (OVNI + vaca)
+│   ├── selo-em-construcao.webp              # selo gerado da galinha
+│   ├── icone-{instagram,youtube,tiktok}.webp  # botões personalizados
 │   └── referencias/                        # referências visuais coletadas
 │   └── README.md   # convenções dos arquivos de imagem
 └── README.md       # este arquivo
