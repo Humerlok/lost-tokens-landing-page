@@ -42,3 +42,7 @@ logo, fundos, GIFs, ícones das redes, selos anos 2000 e o que mais o caos pedir
 - `icone-instagram.webp`, `icone-youtube.webp`, `icone-tiktok.webp` —
   ícones neon personalizados dos botões das redes, recortados de
   `icones-redes-folha.webp` (a folha original gerada, guardada como fonte)
+- `thumb-saxofonista.webp`, `thumb-corredor-infinito.webp`,
+  `thumb-galinha-abduzida.webp` — thumbnails 16:9 geradas para a seção
+  "Transmissões do Caos" (960px de largura, otimizadas)
+- `cursor-lost-tokens.png` — cursor personalizado 32×32 recortado do emblema

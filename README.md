@@ -60,6 +60,8 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 │   ├── divisor-neon.webp                   # divisor gerado (OVNI + vaca)
 │   ├── selo-em-construcao.webp              # selo gerado da galinha
 │   ├── icone-{instagram,youtube,tiktok}.webp  # botões personalizados
+│   ├── thumb-{saxofonista,corredor-infinito,galinha-abduzida}.webp
+│   ├── cursor-lost-tokens.png              # cursor personalizado 32x32
 │   └── referencias/                        # referências visuais coletadas
 │   └── README.md   # convenções dos arquivos de imagem
 └── README.md       # este arquivo
@@ -112,8 +114,10 @@ personagens centrais. Assinatura: **LOST TOKENS `[ DIGITAL CHAOS ]`**.
 - [x] Prancha de identidade visual oficial em `assets/`
 - [x] Banner, arte-chave, emblema circular e logo da galinha em `assets/`
 - [ ] Foto de perfil e marca d'água `LT` recortadas da prancha
-- [ ] GIFs e selos "best viewed in 800x600" de verdade
-- [ ] Página de vídeos em destaque / séries
+- [x] Selos 88x31 em CSS puro ("melhor em 800x600" e amigos)
+- [x] Seção de transmissões/formatos com thumbnails geradas
+- [x] Menu interno, cursor personalizado e paleta em HTML legível no mobile
+- [ ] GIFs animados de verdade
 - [ ] Publicar (GitHub Pages ou onde os tokens pousarem)
 
 ---
