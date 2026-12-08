@@ -24,13 +24,29 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 
 ## Diretrizes do projeto
 
-- **Apenas HTML5 e CSS.** Nada além disso.
 - **Sem frameworks.** Nem CSS, nem JS, nem "só um CDNzinho".
 - **JavaScript liberado a partir de 2026-12-07** (decisão do Renan),
   ainda sem frameworks: um `script.js` enxuto, como melhoria progressiva —
-  a página continua inteira sem ele, só menos assombrada. Hoje ele cuida
-  do contador de visitas, do relógio da transmissão, do glitch ocasional
-  na tagline e do status instável do sinal.
+  a página continua inteira sem ele, só menos assombrada.
+
+### O que o JavaScript faz hoje
+
+- **Boot da transmissão:** overlay de TV antiga ("procurando sinal..."),
+  uma vez por sessão, some sozinho ou ao clicar/teclar; nunca aparece
+  para quem prefere menos movimento
+- **Caça aos tokens:** 5 tokens ★ escondidos pela página, placar no hero,
+  beep sintetizado via WebAudio e progresso salvo no navegador
+- **Controle de intensidade do caos:** slider que ajusta saturação, hue,
+  velocidade das animações e força do glitch em tempo real
+  (de "sinal limpo (suspeito)" a "COLAPSO TOTAL"), valor persistido
+- **Livro de visitas funcional:** formulário com validação, recados
+  salvos no navegador e texto do usuário sempre escapado
+- **Transmissões clicáveis:** modal acessível (Esc, clique fora, foco)
+  com a thumb grande, a descrição do formato e link para o Instagram
+- **Revelação ao rolar, menu destacando a seção atual e rastro de
+  faíscas no cursor** (só desktop com ponteiro fino)
+- Contador de visitas, relógio da transmissão, glitch ocasional na
+  tagline e status instável do sinal, da primeira leva
 - **Medidas sempre dinâmicas no CSS:** `rem`, `em`, `%`, `vw`/`dvh` e
   `clamp()` — nada de `px` fixo, para o layout respirar com a tela e com
   o tamanho de fonte do usuário.
@@ -121,6 +137,8 @@ personagens centrais. Assinatura: **LOST TOKENS `[ DIGITAL CHAOS ]`**.
 - [x] Selos 88x31 em CSS puro ("melhor em 800x600" e amigos)
 - [x] Seção de transmissões/formatos com thumbnails geradas
 - [x] Menu interno, cursor personalizado e paleta em HTML legível no mobile
+- [x] Evolução com JavaScript: boot, caça aos tokens, slider de caos,
+  livro de visitas funcional, modal das transmissões, faíscas
 - [ ] GIFs animados de verdade
 - [ ] Publicar (GitHub Pages ou onde os tokens pousarem)
 
