@@ -28,6 +28,12 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 - **Sem frameworks.** Nem CSS, nem JS, nem "só um CDNzinho".
 - **Sem JavaScript por enquanto.** Se um dia entrar, entra com motivo —
   e o caos continua funcionando sem ele.
+- **Medidas sempre dinâmicas no CSS:** `rem`, `em`, `%`, `vw`/`dvh` e
+  `clamp()` — nada de `px` fixo, para o layout respirar com a tela e com
+  o tamanho de fonte do usuário.
+- **Compatibilidade com mobile:** layout fluido, grade que quebra sozinha,
+  imagens e vídeo com largura máxima de 100%, alvos de toque grandes e
+  nada de rolagem lateral.
 - **Visual caótico anos 2000:** marquee, blink, contador, guestbook,
   bordas `ridge`/`outset`, estrelas, scanlines.
 - **Identidade visual oficial do Lost Tokens** (prancha em
