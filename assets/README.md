@@ -24,3 +24,9 @@ logo, fundos, GIFs, ícones das redes, selos anos 2000 e o que mais o caos pedir
   `og:image` dela
 - `arte-chave-lost-tokens.png` / `.webp` — arte principal 16:9 (1672×941):
   estátua, galinha, OVNI com a vaca e pirâmides sobre a grade neon
+- `emblema-lost-tokens.png` / `.webp` — emblema circular oficial
+  (1254×1254, fundo transparente); o `.webp` é o favicon da página
+- `logo-galinha-lost-tokens.png` / `.webp` — logo horizontal com a galinha
+  (1774×887, fundo transparente)
+- `referencias/` — referências visuais coletadas (não são artes oficiais
+  nem entram na página; ver o README de lá)

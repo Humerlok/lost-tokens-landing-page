@@ -47,6 +47,9 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 │   ├── identidade-visual-lost-tokens.webp  # versão leve usada na página
 │   ├── banner-lost-tokens.png/.webp        # banner largo do topo da página
 │   ├── arte-chave-lost-tokens.png/.webp    # arte principal 16:9
+│   ├── emblema-lost-tokens.png/.webp       # emblema circular (favicon)
+│   ├── logo-galinha-lost-tokens.png/.webp  # logo horizontal com a galinha
+│   └── referencias/                        # referências visuais coletadas
 │   └── README.md   # convenções dos arquivos de imagem
 └── README.md       # este arquivo
 ```
@@ -96,7 +99,8 @@ personagens centrais. Assinatura: **LOST TOKENS `[ DIGITAL CHAOS ]`**.
 
 - [x] Handles das redes confirmados (Instagram, YouTube e TikTok)
 - [x] Prancha de identidade visual oficial em `assets/`
-- [ ] Recortes da prancha: logo, foto de perfil, banner e marca d'água `LT`
+- [x] Banner, arte-chave, emblema circular e logo da galinha em `assets/`
+- [ ] Foto de perfil e marca d'água `LT` recortadas da prancha
 - [ ] GIFs e selos "best viewed in 800x600" de verdade
 - [ ] Página de vídeos em destaque / séries
 - [ ] Publicar (GitHub Pages ou onde os tokens pousarem)
