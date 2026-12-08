@@ -16,10 +16,8 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 | --------- | ------------------------------------------------ |
 | Instagram | https://www.instagram.com/lost_tokens            |
 | YouTube   | https://www.youtube.com/@Lost_Tokens             |
-| TikTok    | https://www.tiktok.com/@lost_tokens              |
+| TikTok    | https://www.tiktok.com/@lost.tokens              |
 
-> ⚠️ **TODO:** confirmar se o handle do TikTok é mesmo `@lost_tokens`.
-> Se for diferente, corrigir em `index.html` e nesta tabela.
 
 ## Diretrizes do projeto
 
@@ -70,7 +68,7 @@ python3 -m http.server 8000
 
 ## Roadmap (o caos, em ordem)
 
-- [ ] Confirmar handle do TikTok
+- [x] Handles das redes confirmados (Instagram, YouTube e TikTok)
 - [ ] Logo e imagens oficiais em `assets/`
 - [ ] GIFs e selos "best viewed in 800x600" de verdade
 - [ ] Página de vídeos em destaque / séries
