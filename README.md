@@ -4,6 +4,11 @@
 
 ## LOST TOKENS `[ DIGITAL CHAOS ]`
 
+**O LADO ABSURDO DA REALIDADE** — o conceito completo da marca (personalidade,
+paleta com distribuição, elementos recorrentes, logo, perfil, banner com área
+segura, marca d'água, thumbnails, vinheta, programas arquivados e princípios)
+está no [Documento Mestre](CONCEITO.md).
+
 Landing page oficial do **Lost Tokens** — um canal de vídeos absurdos,
 surrealistas e imprevisíveis, que explora o lado mais estranho da
 criatividade digital. Sem frase de efeito e sem explicação: só imagem, som
@@ -66,6 +71,7 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 ```
 .
 ├── index.html      # a página (HTML5 semântico)
+├── CONCEITO.md     # Documento Mestre de identidade e conceito
 ├── script.js       # JS enxuto, sem frameworks (melhoria progressiva)
 ├── styles.css      # todo o visual: paleta, glitch, anos 2000
 ├── assets/         # imagens do projeto (logo, fundos, GIFs, ícones)
