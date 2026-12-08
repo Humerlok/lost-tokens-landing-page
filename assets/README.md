@@ -19,3 +19,8 @@ logo, fundos, GIFs, ícones das redes, selos anos 2000 e o que mais o caos pedir
   marca, banner, foto de perfil e marca d'água `LT`
 - `identidade-visual-lost-tokens.webp` — mesma prancha em versão leve,
   é a que a página e o README exibem
+- `banner-lost-tokens.png` / `.webp` — banner largo (1983×793) com todos
+  os elementos da marca; o `.webp` é o banner do topo da página e o
+  `og:image` dela
+- `arte-chave-lost-tokens.png` / `.webp` — arte principal 16:9 (1672×941):
+  estátua, galinha, OVNI com a vaca e pirâmides sobre a grade neon

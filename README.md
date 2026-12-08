@@ -45,6 +45,8 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 ├── assets/         # imagens do projeto (logo, fundos, GIFs, ícones)
 │   ├── identidade-visual-lost-tokens.png   # prancha oficial (original)
 │   ├── identidade-visual-lost-tokens.webp  # versão leve usada na página
+│   ├── banner-lost-tokens.png/.webp        # banner largo do topo da página
+│   ├── arte-chave-lost-tokens.png/.webp    # arte principal 16:9
 │   └── README.md   # convenções dos arquivos de imagem
 └── README.md       # este arquivo
 ```

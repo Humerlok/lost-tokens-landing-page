@@ -397,3 +397,11 @@ body {
 .brand-elements strong {
   color: var(--magenta);
 }
+
+.hero-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px ridge var(--magenta);
+  margin-bottom: 18px;
+}
