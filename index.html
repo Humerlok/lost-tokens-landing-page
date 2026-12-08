@@ -15,6 +15,15 @@
 
   <div class="scanlines" aria-hidden="true"></div>
 
+  <div class="boot" id="boot" hidden aria-hidden="true">
+    <div class="boot-tela">
+      <p class="boot-canal">LT-666 · CANAL PERDIDO</p>
+      <p class="boot-texto">procurando sinal<span class="boot-pontos">...</span></p>
+      <div class="boot-barras" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      <p class="boot-dica">clique ou aperte qualquer tecla para pular</p>
+    </div>
+  </div>
+
   <marquee class="ticker" behavior="scroll" direction="left" scrollamount="6">
     ★ BEM-VINDO AO LOST TOKENS ★ VOCÊ ENCONTROU O QUE NÃO DEVERIA EXISTIR ★ QUESTIONE A REALIDADE ★ MELHOR VISUALIZADO EM 800x600 ★ ASSINE O LIVRO DE VISITAS ★ NÃO ALIMENTE OS TOKENS DEPOIS DA MEIA-NOITE ★
   </marquee>
@@ -29,7 +38,8 @@
 
   <main class="page">
 
-    <header class="hero box" id="inicio">
+    <header class="token-host hero box" id="inicio">
+      <button type="button" class="token-escondido" data-token="token-hero" aria-label="Token perdido escondido: canto do topo da página. Coletar">★</button>
       <p class="blink warning">⚠ ATENÇÃO: ESTA PÁGINA ESTÁ EM CONSTRUÇÃO ETERNA ⚠</p>
       <img class="hero-banner" src="assets/banner-lost-tokens.webp"
            alt="Banner do Lost Tokens: estátua grega de óculos pixelados, galinha de óculos, monitor com smiley X X, OVNI abduzindo uma vaca, astronauta e pirâmides sob luas roxas, com o logo LOST TOKENS [DIGITAL CHAOS]">
@@ -49,12 +59,20 @@
             <span class="counter-digits">000666</span><br>
             DESDE O FIM DO MUNDO
           </p>
-          <p class="hero-status">status do sinal: <strong class="status-sinal">INSTÁVEL</strong> · tokens encontrados: <strong>0</strong> · transmissão às <strong class="relogio-transmissao">--:--:--</strong></p>
+          <p class="hero-status"><span>status do sinal: <strong class="status-sinal">INSTÁVEL</strong></span> · <span>tokens encontrados: <strong id="tokens-encontrados">0</strong>/5</span> · <span>transmissão às <strong class="relogio-transmissao">--:--:--</strong></span></p>
         </div>
+      </div>
+      <p class="caca-dica">★ há 5 tokens perdidos escondidos nesta página. ache todos. ★</p>
+      <div class="controle-caos">
+        <label for="intensidade-caos">INTENSIDADE DO CAOS</label>
+        <input type="range" id="intensidade-caos" min="0" max="100" step="1" value="50"
+               aria-describedby="caos-rotulo">
+        <output id="caos-rotulo" for="intensidade-caos">digital chaos</output>
       </div>
     </header>
 
-    <nav class="box links-box" id="redes" aria-label="Redes do Lost Tokens">
+    <nav class="token-host box links-box" id="redes" aria-label="Redes do Lost Tokens">
+      <button type="button" class="token-escondido" data-token="token-redes" aria-label="Token perdido escondido: caixa das redes sociais. Coletar">★</button>
       <h2 class="box-title">»» ENTRE NO CAOS ««</h2>
       <ul class="links">
         <li>
@@ -84,7 +102,8 @@
       </ul>
     </nav>
 
-    <section class="box" id="transmissoes">
+    <section class="token-host box" id="transmissoes">
+      <button type="button" class="token-escondido" data-token="token-transmissoes" aria-label="Token perdido escondido: seção de transmissões. Coletar">★</button>
       <h2 class="box-title">»» TRANSMISSÕES DO CAOS ««</h2>
       <p class="secao-intro">Formatos que voltam sempre que a realidade pisca. Sem explicação, sem frase de efeito — só imagem e som.</p>
       <div class="transmissoes">
@@ -93,18 +112,21 @@
           <h3>O SAXOFONISTA</h3>
           <p>Ele toca. O mundo enlouquece ao fundo. Ninguém percebe ninguém.</p>
           <span class="transmissao-tag">formato recorrente</span>
+          <button type="button" class="transmissao-abrir" data-transmissao="saxofonista">▶ ABRIR TRANSMISSÃO</button>
         </article>
         <article class="transmissao">
           <img src="assets/thumb-corredor-infinito.webp" alt="Corredor infinito de hotel antigo com portas vazando luz verde e uma galinha de óculos no meio">
           <h3>O CORREDOR</h3>
           <p>Você já passou por essa porta. Você vai passar de novo.</p>
           <span class="transmissao-tag">terror surreal</span>
+          <button type="button" class="transmissao-abrir" data-transmissao="corredor">▶ ABRIR TRANSMISSÃO</button>
         </article>
         <article class="transmissao">
           <img src="assets/thumb-galinha-abduzida.webp" alt="Galinha de óculos de aviador sendo abduzida por um OVNI sobre pirâmides">
           <h3>A ABDUÇÃO</h3>
           <p>Ela viu coisas lá em cima. Ela não conta. Ela só encara.</p>
           <span class="transmissao-tag">caos cômico</span>
+          <button type="button" class="transmissao-abrir" data-transmissao="abducao">▶ ABRIR TRANSMISSÃO</button>
         </article>
       </div>
     </section>
@@ -153,7 +175,8 @@
       </ul>
     </section>
 
-    <section class="box" id="vinheta">
+    <section class="token-host box" id="vinheta">
+      <button type="button" class="token-escondido" data-token="token-vinheta" aria-label="Token perdido escondido: seção da vinheta. Coletar">★</button>
       <h2 class="box-title">VINHETA OFICIAL (7 SEGUNDOS DE COLAPSO)</h2>
       <video class="vinheta" controls preload="none"
              poster="assets/arte-chave-lost-tokens.webp"
@@ -165,6 +188,7 @@
 
     <section class="box guestbook" id="livro">
       <h2 class="box-title">LIVRO DE VISITAS</h2>
+      <div id="lista-recados">
       <p class="guestbook-entry">
         <span class="guest-name">xX_token_perdido_Xx</span> — 03:33 —
         "entrei procurando sentido e saí com um saxofone na cabeça. 10/10, voltaria a me perder"
@@ -177,10 +201,26 @@
         <span class="guest-name">galinha_de_oculos</span> — 04:04 —
         "fui abduzida, voltei, e o site continuava em construção. respeito."
       </p>
+      </div>
+      <form class="guestbook-form" id="guestbook-form" novalidate>
+        <div class="campo">
+          <label for="recado-nome">seu codinome</label>
+          <input type="text" id="recado-nome" name="nome" maxlength="30" required
+                 autocomplete="nickname" placeholder="xX_seu_nome_Xx">
+        </div>
+        <div class="campo">
+          <label for="recado-texto">seu recado para o vazio</label>
+          <textarea id="recado-texto" name="recado" maxlength="180" rows="3" required
+                    placeholder="entrei, vi, não entendi nada. 10/10"></textarea>
+        </div>
+        <button type="submit" class="guestbook-enviar">★ ASSINAR O VAZIO ★</button>
+        <p class="guestbook-status" id="guestbook-status" aria-live="polite"></p>
+      </form>
       <p class="blink guestbook-cta">★ SIGA O @LOST_TOKENS E DEIXE SEU RECADO NO VAZIO ★</p>
     </section>
 
-    <footer class="footer">
+    <footer class="token-host footer">
+      <button type="button" class="token-escondido" data-token="token-rodape" aria-label="Token perdido escondido: rodapé da página. Coletar">★</button>
       <img class="divisor-neon" src="assets/divisor-neon.webp" alt="" aria-hidden="true">
       <p>© LOST TOKENS — nenhum direito reservado, todos os tokens perdidos</p>
       <p class="footer-small">
@@ -202,6 +242,18 @@
   <marquee class="ticker ticker-bottom" behavior="scroll" direction="right" scrollamount="4">
     ★ SIGA @LOST_TOKENS NO INSTAGRAM ★ YOUTUBE ★ TIKTOK ★ QUESTIONE A REALIDADE ★ OS TOKENS CONTINUAM PERDIDOS ★
   </marquee>
+
+  <dialog class="modal" id="modal-transmissao" aria-labelledby="modal-titulo">
+    <button type="button" class="modal-fechar" id="modal-fechar" aria-label="Fechar transmissão">✕</button>
+    <img class="modal-img" id="modal-img" src="assets/thumb-saxofonista.webp" alt="">
+    <h3 class="modal-titulo" id="modal-titulo">TRANSMISSÃO</h3>
+    <p class="modal-desc" id="modal-desc"></p>
+    <p class="modal-tag" id="modal-tag"></p>
+    <a class="modal-link" href="https://www.instagram.com/lost_tokens" target="_blank" rel="noopener noreferrer">▶ VER NO INSTAGRAM @lost_tokens</a>
+  </dialog>
+
+  <p class="toast" id="toast" aria-live="polite" hidden></p>
+  <canvas class="faiscas" id="faiscas" aria-hidden="true"></canvas>
 
   <script src="script.js" defer></script>
 </body>
