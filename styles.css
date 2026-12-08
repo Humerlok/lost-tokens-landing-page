@@ -42,29 +42,18 @@ body {
   margin: 0;
   padding: 0;
   background-color: var(--preto);
-  /* céu estrelado anos 2000, só com gradientes */
-  background-image:
-    radial-gradient(0.0625rem 0.0625rem at 12% 22%, var(--creme) 50%, transparent 51%),
-    radial-gradient(0.0625rem 0.0625rem at 78% 8%, var(--magenta) 50%, transparent 51%),
-    radial-gradient(0.125rem 0.125rem at 34% 64%, var(--verde-acido) 50%, transparent 51%),
-    radial-gradient(0.0625rem 0.0625rem at 56% 38%, var(--creme) 50%, transparent 51%),
-    radial-gradient(0.0625rem 0.0625rem at 90% 52%, var(--verde-acido) 50%, transparent 51%),
-    radial-gradient(0.125rem 0.125rem at 5% 82%, var(--magenta) 50%, transparent 51%),
-    radial-gradient(0.0625rem 0.0625rem at 66% 88%, var(--creme) 50%, transparent 51%),
-    radial-gradient(0.0625rem 0.0625rem at 24% 45%, var(--magenta) 50%, transparent 51%),
-    linear-gradient(180deg, var(--roxo-escuro) 0%, var(--preto) 55%, #2b004d 100%);
-  background-attachment: fixed;
   /* fundo cósmico gerado para o projeto, sob um véu escuro para leitura */
   background-image:
-    linear-gradient(rgba(11, 8, 18, 0.55), rgba(11, 8, 18, 0.78)),
+    linear-gradient(rgba(11, 8, 18, 0.32), rgba(11, 8, 18, 0.68)),
     url("assets/fundo-cosmico.webp");
   background-size: cover;
   background-position: center top;
+  background-attachment: fixed;
   color: var(--creme);
   overflow-x: clip;
   min-height: 100dvh;
   font-family: "FiraCode Nerd Font", "Meslo Nerd Font", "Courier New", Courier, monospace;
-  cursor: crosshair;
+  cursor: url("assets/cursor-lost-tokens.png") 16 16, crosshair;
 }
 
 ::selection {
@@ -80,8 +69,8 @@ body {
   z-index: 10;
   background: repeating-linear-gradient(
     0deg,
-    rgba(0, 0, 0, 0.22) 0rem,
-    rgba(0, 0, 0, 0.22) 0.0625rem,
+    rgba(0, 0, 0, 0.14) 0rem,
+    rgba(0, 0, 0, 0.14) 0.0625rem,
     transparent 0.0625rem,
     transparent 0.1875rem
   );
@@ -114,7 +103,9 @@ body {
 }
 
 .box {
-  background: rgba(10, 0, 24, 0.88);
+  background:
+    repeating-linear-gradient(0deg, rgba(138, 0, 255, 0.05) 0 0.1875rem, transparent 0.1875rem 0.375rem),
+    rgba(10, 0, 24, 0.9);
   border: 0.25rem ridge var(--magenta);
   box-shadow:
     0.5rem 0.5rem 0 rgba(138, 0, 255, 0.55),
@@ -129,8 +120,10 @@ body {
   letter-spacing: 0.125rem;
   color: var(--verde-acido);
   text-shadow: 0.125rem 0.125rem 0 var(--roxo);
-  margin: 0 0 1rem 0;
+  margin: 0 0 1.125rem 0;
   text-align: center;
+  padding-bottom: 0.625rem;
+  border-bottom: 0.1875rem dotted rgba(255, 0, 200, 0.55);
 }
 
 /* ---------- hero ---------- */
@@ -163,36 +156,6 @@ body {
   to { visibility: hidden; }
 }
 
-.logo {
-  font-family: "Anton", "Bebas Neue", "Arial Black", Arial, sans-serif;
-  font-style: italic;
-  font-size: clamp(3.25rem, 13vw, 7.25rem);
-  line-height: 0.95;
-  margin: 0.375rem 0;
-  letter-spacing: 0.125rem;
-  transform: skewX(-6deg);
-}
-
-.logo-lost {
-  display: block;
-  color: var(--creme);
-  overflow-x: clip;
-  min-height: 100dvh;
-  text-shadow:
-    0.25rem 0.25rem 0 var(--magenta),
-    -0.1875rem -0.1875rem 0 var(--verde-acido),
-    0.5rem 0.5rem 0 var(--roxo-escuro);
-}
-
-.logo-tokens {
-  display: block;
-  color: var(--magenta);
-  text-shadow:
-    0.25rem 0.25rem 0 var(--roxo),
-    -0.1875rem -0.1875rem 0 var(--verde-acido),
-    0.5rem 0.5rem 0 var(--preto);
-}
-
 .tagline {
   font-family: "Anton", "Bebas Neue", "Arial Black", Arial, sans-serif;
   color: var(--verde-acido);
@@ -207,17 +170,6 @@ body {
   margin: 0 auto;
   font-size: 1rem;
   line-height: 1.55;
-}
-
-.rainbow {
-  height: 0.5rem;
-  margin: 1.25rem 0;
-  background: linear-gradient(
-    90deg,
-    var(--magenta), var(--roxo), var(--verde-acido),
-    var(--verde-acido), var(--magenta), var(--magenta)
-  );
-  border: 0.0625rem solid var(--preto);
 }
 
 .counter {
@@ -254,13 +206,21 @@ body {
   gap: clamp(0.875rem, 3vw, 1.375rem);
   text-decoration: none;
   color: var(--creme);
-  overflow-x: clip;
-  min-height: 100dvh;
   border: 0.1875rem outset var(--magenta);
   padding: 1rem 1.125rem;
   min-height: 2.75rem;
   background: linear-gradient(90deg, rgba(138, 0, 255, 0.35), rgba(255, 0, 200, 0.18));
   transition: transform 0.08s steps(2), background 0.08s steps(2);
+}
+
+.link-card:hover .link-icon,
+.link-card:focus-visible .link-icon {
+  transform: rotate(-3deg) scale(1.06);
+  filter: drop-shadow(0 0 0.625rem rgba(57, 255, 20, 0.65));
+}
+
+.link-icon {
+  transition: transform 0.12s steps(3), filter 0.12s steps(3);
 }
 
 .link-card:hover,
@@ -368,6 +328,15 @@ body {
 /* ---------- celular ---------- */
 
 @media (max-width: 40rem) {
+  .menu {
+    gap: 0.125rem 0.25rem;
+    padding: 0.375rem;
+  }
+
+  .menu a {
+    padding: 0.5rem 0.375rem;
+  }
+
   .columns {
     grid-template-columns: 1fr;
     gap: 0;
@@ -394,16 +363,6 @@ body {
 }
 
 /* ---------- identidade oficial ---------- */
-
-.digital-chaos {
-  font-family: "FiraCode Nerd Font", "Meslo Nerd Font", "Courier New", monospace;
-  color: var(--verde-acido);
-  letter-spacing: 0.375rem;
-  font-size: clamp(0.875rem, 3.6vw, 1.25rem);
-  font-weight: bold;
-  margin: 0.125rem 0 0 0;
-  text-shadow: 0.125rem 0.125rem 0 var(--roxo-escuro);
-}
 
 .brand-board {
   display: block;
@@ -444,7 +403,9 @@ body {
 .divisor-neon {
   display: block;
   width: 100%;
-  height: auto;
+  height: clamp(3.5rem, 13vw, 6.5rem);
+  object-fit: cover;
+  object-position: center;
   margin: 1.25rem 0;
   mix-blend-mode: screen;
 }
@@ -480,3 +441,229 @@ body {
     animation: none;
   }
 }
+
+/* ---------- menu interno anos 2000 ---------- */
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 0.5rem;
+  width: min(53.75rem, 100% - 1.75rem);
+  margin: 0.875rem auto 0 auto;
+  padding: 0.5rem;
+  background: rgba(10, 0, 24, 0.9);
+  border: 0.1875rem ridge var(--roxo);
+  text-align: center;
+}
+
+.menu a {
+  color: var(--verde-acido);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: clamp(0.75rem, 3.2vw, 0.9375rem);
+  letter-spacing: 0.0625rem;
+  padding: 0.5rem 0.625rem;
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  background: var(--magenta);
+  color: var(--preto);
+  outline: 0.125rem dashed var(--verde-acido);
+  outline-offset: 0.125rem;
+}
+
+/* título acessível sem duplicar a marca do banner */
+.sr-only {
+  position: absolute;
+  width: 0.0625rem;
+  height: 0.0625rem;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- rodapé do hero: selo + contador ---------- */
+
+.hero-rodape {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 4vw, 2rem);
+}
+
+.hero-rodape .selo-construcao {
+  margin: 0;
+  width: clamp(6.5rem, 26vw, 9rem);
+}
+
+.hero-status {
+  font-size: 0.8125rem;
+  letter-spacing: 0.0625rem;
+  margin: 0.75rem 0 0 0;
+  opacity: 0.9;
+}
+
+.hero-status strong {
+  color: var(--verde-acido);
+}
+
+/* ---------- transmissões ---------- */
+
+.secao-intro {
+  text-align: center;
+  max-width: 36rem;
+  margin: 0 auto 1.25rem auto;
+  line-height: 1.55;
+  font-size: 0.9375rem;
+}
+
+.transmissoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: clamp(0.875rem, 3vw, 1.25rem);
+}
+
+.transmissao {
+  border: 0.1875rem outset var(--roxo);
+  background: rgba(11, 8, 18, 0.85);
+  padding: 0.625rem;
+  transition: transform 0.1s steps(3), border-color 0.1s steps(3);
+}
+
+.transmissao:hover {
+  transform: translateY(-0.25rem) rotate(-0.5deg);
+  border-color: var(--verde-acido);
+}
+
+.transmissao img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 0.125rem solid var(--preto);
+}
+
+.transmissao h3 {
+  font-family: "Anton", "Bebas Neue", "Arial Black", Arial, sans-serif;
+  font-style: italic;
+  letter-spacing: 0.125rem;
+  color: var(--magenta);
+  text-shadow: 0.125rem 0.125rem 0 var(--preto);
+  margin: 0.75rem 0 0.375rem 0;
+  font-size: 1.25rem;
+}
+
+.transmissao p {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.transmissao-tag {
+  display: inline-block;
+  background: var(--verde-acido);
+  color: var(--preto);
+  font-weight: bold;
+  font-size: 0.75rem;
+  letter-spacing: 0.0625rem;
+  padding: 0.25rem 0.5rem;
+  text-transform: uppercase;
+}
+
+/* ---------- selos 88x31 e voltar ao topo ---------- */
+
+.selos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.selo {
+  width: 5.5rem;
+  height: 1.9375rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.5625rem;
+  font-weight: bold;
+  line-height: 1.25;
+  letter-spacing: 0.0625rem;
+  border: 0.125rem outset var(--creme);
+  color: var(--preto);
+}
+
+.selo-magenta { background: var(--magenta); }
+.selo-verde { background: var(--verde-acido); }
+.selo-roxo { background: var(--roxo); color: var(--creme); }
+.selo-creme { background: var(--creme); }
+
+.voltar-topo a {
+  color: var(--verde-acido);
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.5rem;
+  display: inline-block;
+  min-height: 2.75rem;
+}
+
+.voltar-topo a:hover,
+.voltar-topo a:focus-visible {
+  color: var(--magenta);
+  text-decoration: underline wavy;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .transmissao,
+  .link-icon {
+    transition: none;
+  }
+}
+
+/* ---------- paleta oficial em HTML (legível no mobile) ---------- */
+
+.paleta {
+  list-style: none;
+  margin: 1.25rem 0 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+  gap: 0.625rem;
+  text-align: center;
+  font-size: 0.8125rem;
+}
+
+.paleta li {
+  border: 0.125rem outset var(--roxo);
+  background: rgba(11, 8, 18, 0.85);
+  padding: 0.625rem 0.375rem;
+  line-height: 1.5;
+}
+
+.paleta strong {
+  display: block;
+  color: var(--verde-acido);
+  letter-spacing: 0.0625rem;
+}
+
+.amostra {
+  display: block;
+  height: 2rem;
+  margin-bottom: 0.5rem;
+  border: 0.125rem solid var(--preto);
+}
+
+.amostra-roxo { background: var(--roxo); }
+.amostra-magenta { background: var(--magenta); }
+.amostra-verde { background: var(--verde-acido); }
+.amostra-creme { background: var(--creme); }
+.amostra-preto { background: var(--preto); border-color: var(--magenta); }

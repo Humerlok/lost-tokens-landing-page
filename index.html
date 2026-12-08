@@ -19,33 +19,42 @@
     ★ BEM-VINDO AO LOST TOKENS ★ VOCÊ ENCONTROU O QUE NÃO DEVERIA EXISTIR ★ QUESTIONE A REALIDADE ★ MELHOR VISUALIZADO EM 800x600 ★ ASSINE O LIVRO DE VISITAS ★ NÃO ALIMENTE OS TOKENS DEPOIS DA MEIA-NOITE ★
   </marquee>
 
+  <nav class="menu" aria-label="Navegação da página">
+    <a href="#inicio">[ INÍCIO ]</a>
+    <a href="#redes">[ REDES ]</a>
+    <a href="#transmissoes">[ TRANSMISSÕES ]</a>
+    <a href="#vinheta">[ VINHETA ]</a>
+    <a href="#livro">[ LIVRO DE VISITAS ]</a>
+  </nav>
+
   <main class="page">
 
-    <header class="hero box">
+    <header class="hero box" id="inicio">
       <p class="blink warning">⚠ ATENÇÃO: ESTA PÁGINA ESTÁ EM CONSTRUÇÃO ETERNA ⚠</p>
       <img class="hero-banner" src="assets/banner-lost-tokens.webp"
            alt="Banner do Lost Tokens: estátua grega de óculos pixelados, galinha de óculos, monitor com smiley X X, OVNI abduzindo uma vaca, astronauta e pirâmides sob luas roxas, com o logo LOST TOKENS [DIGITAL CHAOS]">
-      <h1 class="logo">
-        <span class="logo-lost">LOST</span>
-        <span class="logo-tokens">TOKENS</span>
-      </h1>
-      <p class="digital-chaos">[ DIGITAL CHAOS ]</p>
+      <h1 class="sr-only">Lost Tokens [Digital Chaos]</h1>
       <p class="tagline">VOCÊ ENCONTROU O QUE NÃO DEVERIA EXISTIR</p>
       <p class="subtitle">
         Um canal de vídeos absurdos, surrealistas e imprevisíveis, que explora
         o lado mais estranho da criatividade digital.
       </p>
       <img class="divisor-neon" src="assets/divisor-neon.webp" alt="" aria-hidden="true">
-      <img class="selo-construcao" src="assets/selo-em-construcao.webp"
-           alt="Selo de página em construção: galinha roxa de óculos de aviador segurando uma placa ao lado de um cone neon verde">
-      <p class="counter">
-        VOCÊ É O VISITANTE Nº
-        <span class="counter-digits">000666</span>
-        DESDE O FIM DO MUNDO
-      </p>
+      <div class="hero-rodape">
+        <img class="selo-construcao" src="assets/selo-em-construcao.webp"
+             alt="Selo de página em construção: galinha roxa de óculos de aviador segurando uma placa ao lado de um cone neon verde">
+        <div class="hero-contador">
+          <p class="counter">
+            VOCÊ É O VISITANTE Nº<br>
+            <span class="counter-digits">000666</span><br>
+            DESDE O FIM DO MUNDO
+          </p>
+          <p class="hero-status">status do sinal: <strong>INSTÁVEL</strong> · tokens encontrados: <strong>0</strong></p>
+        </div>
+      </div>
     </header>
 
-    <nav class="box links-box" aria-label="Redes do Lost Tokens">
+    <nav class="box links-box" id="redes" aria-label="Redes do Lost Tokens">
       <h2 class="box-title">»» ENTRE NO CAOS ««</h2>
       <ul class="links">
         <li>
@@ -75,6 +84,31 @@
       </ul>
     </nav>
 
+    <section class="box" id="transmissoes">
+      <h2 class="box-title">»» TRANSMISSÕES DO CAOS ««</h2>
+      <p class="secao-intro">Formatos que voltam sempre que a realidade pisca. Sem explicação, sem frase de efeito — só imagem e som.</p>
+      <div class="transmissoes">
+        <article class="transmissao">
+          <img src="assets/thumb-saxofonista.webp" alt="Saxofonista calmo tocando enquanto uma multidão hipnotizada olha para telas gigantes sob um OVNI">
+          <h3>O SAXOFONISTA</h3>
+          <p>Ele toca. O mundo enlouquece ao fundo. Ninguém percebe ninguém.</p>
+          <span class="transmissao-tag">formato recorrente</span>
+        </article>
+        <article class="transmissao">
+          <img src="assets/thumb-corredor-infinito.webp" alt="Corredor infinito de hotel antigo com portas vazando luz verde e uma galinha de óculos no meio">
+          <h3>O CORREDOR</h3>
+          <p>Você já passou por essa porta. Você vai passar de novo.</p>
+          <span class="transmissao-tag">terror surreal</span>
+        </article>
+        <article class="transmissao">
+          <img src="assets/thumb-galinha-abduzida.webp" alt="Galinha de óculos de aviador sendo abduzida por um OVNI sobre pirâmides">
+          <h3>A ABDUÇÃO</h3>
+          <p>Ela viu coisas lá em cima. Ela não conta. Ela só encara.</p>
+          <span class="transmissao-tag">caos cômico</span>
+        </article>
+      </div>
+    </section>
+
     <section class="columns">
       <article class="box">
         <h2 class="box-title">O QUE É ISSO???</h2>
@@ -97,6 +131,8 @@
           <li>o glitch não é erro, é assinatura</li>
           <li>se fez sentido, a gente refaz</li>
           <li>nenhum token foi encontrado neste processo</li>
+          <li>a galinha sabe de coisas que a gente não sabe</li>
+          <li>se a transmissão cair, era para cair</li>
         </ul>
       </article>
     </section>
@@ -108,9 +144,16 @@
       <p class="brand-elements">
         <strong>X X</strong> · vaca abduzida · OVNI · pirâmides · linhas de velocidade
       </p>
+      <ul class="paleta" aria-label="Paleta oficial de cores">
+        <li><span class="amostra amostra-roxo"></span>Roxo Elétrico<strong>#8A00FF</strong></li>
+        <li><span class="amostra amostra-magenta"></span>Magenta Neon<strong>#FF00C8</strong></li>
+        <li><span class="amostra amostra-verde"></span>Verde Ácido<strong>#39FF14</strong></li>
+        <li><span class="amostra amostra-creme"></span>Creme<strong>#E8DBBF</strong></li>
+        <li><span class="amostra amostra-preto"></span>Preto Profundo<strong>#0B0812</strong></li>
+      </ul>
     </section>
 
-    <section class="box">
+    <section class="box" id="vinheta">
       <h2 class="box-title">VINHETA OFICIAL (7 SEGUNDOS DE COLAPSO)</h2>
       <video class="vinheta" controls preload="none"
              poster="assets/arte-chave-lost-tokens.webp"
@@ -120,7 +163,7 @@
       <p class="brand-elements">a transmissão começa → o universo aparece → colapso digital → a marca é revelada</p>
     </section>
 
-    <section class="box guestbook">
+    <section class="box guestbook" id="livro">
       <h2 class="box-title">LIVRO DE VISITAS</h2>
       <p class="guestbook-entry">
         <span class="guest-name">xX_token_perdido_Xx</span> — 03:33 —
@@ -129,6 +172,10 @@
       <p class="guestbook-entry">
         <span class="guest-name">anon_2003</span> — 23:59 —
         "essa página me lembrou a internet de verdade. assustador. assinei."
+      </p>
+      <p class="guestbook-entry">
+        <span class="guest-name">galinha_de_oculos</span> — 04:04 —
+        "fui abduzida, voltei, e o site continuava em construção. respeito."
       </p>
       <p class="blink guestbook-cta">★ SIGA O @LOST_TOKENS E DEIXE SEU RECADO NO VAZIO ★</p>
     </section>
@@ -141,6 +188,13 @@
         Como em 2003, mas com IA sonhando por trás.
       </p>
       <p class="footer-small">melhor visualizado com os olhos abertos :: resolução recomendada: a da sua tela</p>
+      <div class="selos" aria-label="Selos da página">
+        <span class="selo selo-magenta">HTML5 + CSS<br>PUROS</span>
+        <span class="selo selo-verde">SEM<br>JAVASCRIPT</span>
+        <span class="selo selo-roxo">MELHOR EM<br>800x600</span>
+        <span class="selo selo-creme">QUESTIONE<br>A REALIDADE</span>
+      </div>
+      <p class="voltar-topo"><a href="#inicio">▲ voltar ao topo do abismo ▲</a></p>
     </footer>
 
   </main>
