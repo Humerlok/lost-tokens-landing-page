@@ -11,3 +11,11 @@ logo, fundos, GIFs, ícones das redes, selos anos 2000 e o que mais o caos pedir
   `.gif` para o caos animado, `.svg` para ícones quando fizer sentido
 - Referenciar no HTML/CSS com caminho relativo: `assets/nome-do-arquivo.png`
 - Toda imagem no HTML leva `alt` descritivo (o caos também é acessível)
+
+## Arquivos atuais
+
+- `identidade-visual-lost-tokens.png` — prancha oficial da identidade
+  visual (original, 1536×1024): logo, paleta, tipografia, elementos da
+  marca, banner, foto de perfil e marca d'água `LT`
+- `identidade-visual-lost-tokens.webp` — mesma prancha em versão leve,
+  é a que a página e o README exibem

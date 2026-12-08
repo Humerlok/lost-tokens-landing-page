@@ -2,9 +2,12 @@
 
 > Você encontrou o que não deveria existir.
 
-Landing page oficial do **Lost Tokens** — canal de vídeos caóticos criados por IA:
-humor, terror, surrealismo e glitch, sem frase de efeito e sem explicação.
-Só imagem, som e o desconforto de ter visto algo que não era para existir.
+## LOST TOKENS `[ DIGITAL CHAOS ]`
+
+Landing page oficial do **Lost Tokens** — um canal de vídeos absurdos,
+surrealistas e imprevisíveis, que explora o lado mais estranho da
+criatividade digital. Sem frase de efeito e sem explicação: só imagem, som
+e o desconforto de ter visto algo que não era para existir.
 
 A página é uma homenagem à internet antiga dos anos 2000: letreiro rolante,
 contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
@@ -27,9 +30,9 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
   e o caos continua funcionando sem ele.
 - **Visual caótico anos 2000:** marquee, blink, contador, guestbook,
   bordas `ridge`/`outset`, estrelas, scanlines.
-- **Identidade visual do Lost Tokens:** roxo e magenta dominantes,
-  verde ácido como acento, preto e creme; tipografia em caixa alta,
-  inclinada e tecnológica.
+- **Identidade visual oficial do Lost Tokens** (prancha em
+  `assets/identidade-visual-lost-tokens.png`): paleta, tipografia e
+  elementos da marca conforme a seção abaixo.
 - **Links de toda a rede** sempre atualizados na página: Instagram,
   YouTube e TikTok (e o que mais nascer do caos).
 
@@ -40,6 +43,8 @@ contador de visitas, livro de visitas, bordas em relevo, céu estrelado e
 ├── index.html      # a página (HTML5 semântico, sem JS)
 ├── styles.css      # todo o visual: paleta, glitch, anos 2000
 ├── assets/         # imagens do projeto (logo, fundos, GIFs, ícones)
+│   ├── identidade-visual-lost-tokens.png   # prancha oficial (original)
+│   ├── identidade-visual-lost-tokens.webp  # versão leve usada na página
 │   └── README.md   # convenções dos arquivos de imagem
 └── README.md       # este arquivo
 ```
@@ -55,21 +60,41 @@ python3 -m http.server 8000
 # depois abra http://localhost:8000
 ```
 
-## Identidade visual
+## Identidade visual oficial
 
-| Cor          | Hex       | Uso                              |
-| ------------ | --------- | -------------------------------- |
-| Roxo         | `#6a00ff` | dominante, sombras, gradientes   |
-| Magenta      | `#ff00c8` | dominante, título, destaques     |
-| Verde ácido  | `#b6ff00` | acento, avisos, contador         |
-| Ciano        | `#01cdfe` | apoio glitch/vaporwave           |
-| Preto        | `#050008` | fundo                            |
-| Creme        | `#fff6e5` | texto                            |
+![Prancha de identidade visual do Lost Tokens](assets/identidade-visual-lost-tokens.webp)
+
+### Paleta de cores (oficial)
+
+| Cor             | Hex       | Uso       |
+| --------------- | --------- | --------- |
+| Roxo Elétrico   | `#8A00FF` | principal |
+| Magenta Neon    | `#FF00C8` | destaque  |
+| Verde Ácido     | `#39FF14` | acento    |
+| Creme           | `#E8DBBF` | contraste |
+| Preto Profundo  | `#0B0812` | fundo     |
+
+### Tipografia (uso recomendado)
+
+- **Títulos e destaques:** Anton / Bebas Neue — impacto e legibilidade
+- **Textos e apoio:** FiraCode Nerd Font / Meslo Nerd Font — técnico e digital
+
+Na página, as fontes entram como pilha com fallbacks locais
+(`"Anton", "Bebas Neue", "Arial Black", ...`), sem carregar fonte externa,
+para manter a diretriz de só HTML5 + CSS. Se um dia decidirmos embutir as
+fontes em `assets/` com `@font-face`, continua sendo só CSS.
+
+### Elementos da marca
+
+Smiley `X X`, vaca abduzida, OVNI, pirâmides e linhas de velocidade —
+com a estátua grega de óculos pixelados e a galinha de óculos como
+personagens centrais. Assinatura: **LOST TOKENS `[ DIGITAL CHAOS ]`**.
 
 ## Roadmap (o caos, em ordem)
 
 - [x] Handles das redes confirmados (Instagram, YouTube e TikTok)
-- [ ] Logo e imagens oficiais em `assets/`
+- [x] Prancha de identidade visual oficial em `assets/`
+- [ ] Recortes da prancha: logo, foto de perfil, banner e marca d'água `LT`
 - [ ] GIFs e selos "best viewed in 800x600" de verdade
 - [ ] Página de vídeos em destaque / séries
 - [ ] Publicar (GitHub Pages ou onde os tokens pousarem)

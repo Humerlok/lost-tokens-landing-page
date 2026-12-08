@@ -2,19 +2,21 @@
    LOST TOKENS — landing page
    HTML5 + CSS puros. Sem frameworks. Sem JavaScript.
    Visual: caos da internet antiga (anos 2000) x vaporwave/glitch
-   Paleta: roxo e magenta dominantes, verde ácido de acento,
-           preto e creme.
+   Paleta oficial (prancha de identidade visual):
+   Roxo Elétrico #8A00FF · Magenta Neon #FF00C8 · Verde Ácido #39FF14
+   Creme #E8DBBF · Preto Profundo #0B0812
+   Tipografia oficial: Anton / Bebas Neue (títulos) e
+   FiraCode Nerd Font / Meslo Nerd Font (texto), com fallbacks locais —
+   sem carregar fontes externas, para manter só HTML5 + CSS.
    ============================================================ */
 
 :root {
-  --roxo: #6a00ff;
+  --roxo: #8a00ff;          /* Roxo Elétrico — principal */
   --roxo-escuro: #1a0033;
-  --magenta: #ff00c8;
-  --rosa: #ff71ce;
-  --verde-acido: #b6ff00;
-  --ciano: #01cdfe;
-  --preto: #050008;
-  --creme: #fff6e5;
+  --magenta: #ff00c8;       /* Magenta Neon — destaque */
+  --verde-acido: #39ff14;   /* Verde Ácido — acento */
+  --preto: #0b0812;         /* Preto Profundo — fundo */
+  --creme: #e8dbbf;         /* Creme — contraste */
 }
 
 * {
@@ -33,17 +35,17 @@ body {
   /* céu estrelado anos 2000, só com gradientes */
   background-image:
     radial-gradient(1px 1px at 12% 22%, var(--creme) 50%, transparent 51%),
-    radial-gradient(1px 1px at 78% 8%, var(--rosa) 50%, transparent 51%),
-    radial-gradient(2px 2px at 34% 64%, var(--ciano) 50%, transparent 51%),
+    radial-gradient(1px 1px at 78% 8%, var(--magenta) 50%, transparent 51%),
+    radial-gradient(2px 2px at 34% 64%, var(--verde-acido) 50%, transparent 51%),
     radial-gradient(1px 1px at 56% 38%, var(--creme) 50%, transparent 51%),
     radial-gradient(1px 1px at 90% 52%, var(--verde-acido) 50%, transparent 51%),
     radial-gradient(2px 2px at 5% 82%, var(--magenta) 50%, transparent 51%),
     radial-gradient(1px 1px at 66% 88%, var(--creme) 50%, transparent 51%),
-    radial-gradient(1px 1px at 24% 45%, var(--rosa) 50%, transparent 51%),
+    radial-gradient(1px 1px at 24% 45%, var(--magenta) 50%, transparent 51%),
     linear-gradient(180deg, var(--roxo-escuro) 0%, var(--preto) 55%, #2b004d 100%);
   background-attachment: fixed;
   color: var(--creme);
-  font-family: "Courier New", Courier, monospace;
+  font-family: "FiraCode Nerd Font", "Meslo Nerd Font", "Courier New", Courier, monospace;
   cursor: crosshair;
 }
 
@@ -73,12 +75,12 @@ body {
   display: block;
   background: var(--magenta);
   color: var(--preto);
-  font-family: "Arial Black", Arial, sans-serif;
+  font-family: "Anton", "Bebas Neue", "Arial Black", Arial, sans-serif;
   font-weight: 900;
   font-size: 14px;
   letter-spacing: 1px;
   padding: 6px 0;
-  border-top: 3px ridge var(--rosa);
+  border-top: 3px ridge var(--magenta);
   border-bottom: 3px ridge var(--roxo);
 }
 
@@ -98,14 +100,14 @@ body {
   background: rgba(10, 0, 24, 0.88);
   border: 4px ridge var(--magenta);
   box-shadow:
-    8px 8px 0 rgba(106, 0, 255, 0.55),
-    -4px -4px 0 rgba(182, 255, 0, 0.25);
+    8px 8px 0 rgba(138, 0, 255, 0.55),
+    -4px -4px 0 rgba(57, 255, 20, 0.25);
   padding: 22px 24px;
   margin-bottom: 26px;
 }
 
 .box-title {
-  font-family: "Arial Black", Arial, sans-serif;
+  font-family: "Anton", "Bebas Neue", "Arial Black", Arial, sans-serif;
   font-size: 20px;
   letter-spacing: 2px;
   color: var(--verde-acido);
@@ -145,7 +147,7 @@ body {
 }
 
 .logo {
-  font-family: "Arial Black", Arial, sans-serif;
+  font-family: "Anton", "Bebas Neue", "Arial Black", Arial, sans-serif;
   font-style: italic;
   font-size: clamp(52px, 13vw, 116px);
   line-height: 0.95;
@@ -159,7 +161,7 @@ body {
   color: var(--creme);
   text-shadow:
     4px 4px 0 var(--magenta),
-    -3px -3px 0 var(--ciano),
+    -3px -3px 0 var(--verde-acido),
     8px 8px 0 var(--roxo-escuro);
 }
 
@@ -173,8 +175,8 @@ body {
 }
 
 .tagline {
-  font-family: "Arial Black", Arial, sans-serif;
-  color: var(--ciano);
+  font-family: "Anton", "Bebas Neue", "Arial Black", Arial, sans-serif;
+  color: var(--verde-acido);
   letter-spacing: 3px;
   font-size: clamp(13px, 3.4vw, 19px);
   margin: 14px 0 8px 0;
@@ -193,8 +195,8 @@ body {
   margin: 20px 0;
   background: linear-gradient(
     90deg,
-    var(--magenta), var(--roxo), var(--ciano),
-    var(--verde-acido), var(--rosa), var(--magenta)
+    var(--magenta), var(--roxo), var(--verde-acido),
+    var(--verde-acido), var(--magenta), var(--magenta)
   );
   border: 1px solid var(--preto);
 }
@@ -231,9 +233,9 @@ body {
   display: block;
   text-decoration: none;
   color: var(--creme);
-  border: 3px outset var(--rosa);
+  border: 3px outset var(--magenta);
   padding: 16px 18px;
-  background: linear-gradient(90deg, rgba(106, 0, 255, 0.35), rgba(255, 0, 200, 0.18));
+  background: linear-gradient(90deg, rgba(138, 0, 255, 0.35), rgba(255, 0, 200, 0.18));
   transition: transform 0.08s steps(2), background 0.08s steps(2);
 }
 
@@ -249,16 +251,16 @@ body {
 
 .link-name {
   display: block;
-  font-family: "Arial Black", Arial, sans-serif;
+  font-family: "Anton", "Bebas Neue", "Arial Black", Arial, sans-serif;
   font-style: italic;
   font-size: 28px;
   letter-spacing: 2px;
   text-shadow: 3px 3px 0 var(--preto);
 }
 
-.link-instagram .link-name { color: var(--rosa); }
-.link-youtube .link-name { color: #ff3131; }
-.link-tiktok .link-name { color: var(--ciano); }
+.link-instagram .link-name { color: var(--magenta); }
+.link-youtube .link-name { color: var(--creme); }
+.link-tiktok .link-name { color: var(--verde-acido); }
 
 .link-handle {
   display: block;
@@ -307,14 +309,14 @@ body {
 /* ---------- livro de visitas ---------- */
 
 .guestbook-entry {
-  border-left: 4px dotted var(--ciano);
+  border-left: 4px dotted var(--verde-acido);
   padding-left: 12px;
   line-height: 1.55;
   font-size: 15px;
 }
 
 .guest-name {
-  color: var(--rosa);
+  color: var(--magenta);
   font-weight: bold;
 }
 
@@ -364,4 +366,34 @@ body {
   .link-card {
     transition: none;
   }
+}
+
+/* ---------- identidade oficial ---------- */
+
+.digital-chaos {
+  font-family: "FiraCode Nerd Font", "Meslo Nerd Font", "Courier New", monospace;
+  color: var(--verde-acido);
+  letter-spacing: 6px;
+  font-size: clamp(14px, 3.6vw, 20px);
+  font-weight: bold;
+  margin: 2px 0 0 0;
+  text-shadow: 2px 2px 0 var(--roxo-escuro);
+}
+
+.brand-board {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px ridge var(--roxo);
+}
+
+.brand-elements {
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin: 14px 0 0 0;
+}
+
+.brand-elements strong {
+  color: var(--magenta);
 }
