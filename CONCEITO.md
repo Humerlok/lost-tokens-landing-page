@@ -170,6 +170,31 @@ digitais, glitches sonoros, impactos cinematográficos, beeps, energia.
 Lost Tokens é a marca principal e pode abrigar programas/formatos variados,
 sem se limitar a um só.
 
+### Série do bebê (piloto, conceito passado por Renan em 2026-12-07)
+
+Série de humor com 3 personagens: um **bebê de 1 ano** (protagonista), sua
+**mãe** — mãe solteira descuidada — e o **avô**, velho em cadeira de rodas que
+mal consegue se mover e falar, só solta gemidos. Cenário tipo a série Friends,
+visual de **sitcom americana dos anos 90**.
+
+Estrutura fixa de cada episódio: a mãe precisa sair de casa por algum motivo,
+deixa o bebê com o avô e sai apressada dizendo que é rapidinho. Assim que ela
+sai, o bebê — antes com cara de santo — se transforma num bebê da bagunça. O
+humor é a bagunça que ele faz (uma diferente por episódio), com o avô sem
+conseguir conter o bebê nem se proteger dele. O episódio termina com a mãe
+voltando e nem desconfiando do que o bebê fez.
+
+Duração: episódios curtinhos, de **30 a 60 segundos** no máximo.
+
+### O Saxofonista (formato recorrente)
+
+O mesmo personagem — homem de meia-idade, bigode, óculos aviador, camisa
+tropical colorida, saxofone dourado — tocando calmo enquanto ao fundo acontece
+algo que mostra a sociedade alienada/distraída por uma febre (o primeiro foi o
+lançamento do GTA VI). Referências oficiais do personagem em
+`assets/referencias/saxofonista-referencia-*.jpg`; imagem oficial em
+`assets/thumb-saxofonista.webp`.
+
 O jornal nonsense com IA (notícias da semana com humor, bode âncora) e o
 **Mr. Lost** — bode de chifres grandes, óculos de aviador, capa vermelha,
 gravura vintage gótica/ocultista — estão **ENGAVETADOS**. Não usar como mascote
