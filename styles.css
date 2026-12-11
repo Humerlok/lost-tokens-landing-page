@@ -1199,3 +1199,28 @@ body {
   margin: 0.375rem 0 0.5rem 0;
   text-shadow: 0.125rem 0.125rem 0 var(--roxo-escuro);
 }
+
+/* ---------- joguinho: fuga da galinha ---------- */
+.jogo { text-align: center; }
+#jogo-canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: var(--preto);
+  border: 0.1875rem ridge var(--roxo);
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.jogo-placar { font-family: "FiraCode Nerd Font", "Meslo Nerd Font", monospace; color: var(--creme); }
+.jogo-placar strong { color: var(--verde-acido); }
+.jogo-botao {
+  font-family: inherit;
+  font-weight: bold;
+  color: var(--preto);
+  background: var(--magenta);
+  border: 0.1875rem outset var(--creme);
+  padding: 0.625rem 1.25rem;
+  cursor: pointer;
+}
+.jogo-botao:active { border-style: inset; }
+.jogo-status { color: var(--magenta); min-height: 1.25rem; }

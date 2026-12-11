@@ -393,3 +393,137 @@
     requestAnimationFrame(animar);
   }
 })();
+
+/* ---------- joguinho: fuga da galinha ---------- */
+(function () {
+  var canvas = document.getElementById("jogo-canvas");
+  if (!canvas || !canvas.getContext) return;
+  var ctx = canvas.getContext("2d");
+  var W = canvas.width, H = canvas.height, CHAO = H - 34;
+  var pontosEl = document.getElementById("jogo-pontos");
+  var recordeEl = document.getElementById("jogo-recorde");
+  var statusEl = document.getElementById("jogo-status");
+  var botao = document.getElementById("jogo-botao");
+  var recorde = 0;
+  try { recorde = parseInt(localStorage.getItem("lost-tokens-galinha-recorde") || "0", 10) || 0; } catch (e) {}
+  recordeEl.textContent = recorde;
+
+  var jogando = false, pontos = 0, velocidade = 5, quadro = 0;
+  var galinha = { x: 80, y: CHAO, vy: 0, r: 17 };
+  var feixes = [], proximo = 70;
+
+  function desenharFundo() {
+    ctx.fillStyle = "#0b0812"; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#e8dbbf";
+    for (var i = 0; i < 40; i++) {
+      var sx = (i * 173 + 41) % W, sy = (i * 97 + 13) % (CHAO - 60);
+      ctx.fillRect(sx, sy, 2, 2);
+    }
+    // pirâmides ao fundo
+    ctx.fillStyle = "#1a0033";
+    [[40, 130], [300, 90], [560, 150]].forEach(function (p) {
+      ctx.beginPath(); ctx.moveTo(p[0], CHAO); ctx.lineTo(p[0] + p[1] / 2, CHAO - p[1] * 0.62); ctx.lineTo(p[0] + p[1], CHAO); ctx.closePath(); ctx.fill();
+    });
+    // chão
+    ctx.fillStyle = "#8a00ff"; ctx.fillRect(0, CHAO + 16, W, 3);
+    ctx.fillStyle = "#39ff14";
+    for (var x = -(quadro * velocidade % 36); x < W; x += 36) ctx.fillRect(x, CHAO + 24, 18, 3);
+    // OVNI
+    var ux = W - 130 + Math.sin(quadro / 22) * 26, uy = 42 + Math.sin(quadro / 15) * 5;
+    ctx.fillStyle = "rgba(57,255,20,0.16)";
+    ctx.beginPath(); ctx.moveTo(ux - 16, uy + 12); ctx.lineTo(ux + 16, uy + 12); ctx.lineTo(ux + 52, CHAO + 16); ctx.lineTo(ux - 52, CHAO + 16); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = "#8a00ff";
+    ctx.beginPath(); ctx.ellipse(ux, uy + 10, 46, 13, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#ff00c8";
+    ctx.beginPath(); ctx.ellipse(ux, uy, 22, 15, 0, Math.PI, 0); ctx.fill();
+    ctx.fillStyle = "#39ff14";
+    [-30, -10, 10, 30].forEach(function (d) { ctx.beginPath(); ctx.arc(ux + d, uy + 13, 3.4, 0, Math.PI * 2); ctx.fill(); });
+  }
+
+  function desenharGalinha() {
+    var x = galinha.x, y = galinha.y, passo = Math.sin(quadro / 3) * 6;
+    ctx.strokeStyle = "#e8dbbf"; ctx.lineWidth = 3;
+    if (galinha.y >= CHAO) {
+      ctx.beginPath(); ctx.moveTo(x - 4, y + 12); ctx.lineTo(x - 4 + passo, y + 20); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x + 6, y + 12); ctx.lineTo(x + 6 - passo, y + 20); ctx.stroke();
+    }
+    ctx.fillStyle = "#e8dbbf";
+    ctx.beginPath(); ctx.ellipse(x, y, 20, 15, 0, 0, Math.PI * 2); ctx.fill(); // corpo
+    ctx.beginPath(); ctx.arc(x + 16, y - 13, 10, 0, Math.PI * 2); ctx.fill(); // cabeça
+    ctx.fillStyle = "#ff00c8";
+    ctx.beginPath(); ctx.arc(x + 13, y - 23, 4, 0, Math.PI * 2); ctx.arc(x + 19, y - 24, 4, 0, Math.PI * 2); ctx.fill(); // crista
+    ctx.fillStyle = "#39ff14";
+    ctx.beginPath(); ctx.moveTo(x + 25, y - 14); ctx.lineTo(x + 34, y - 10); ctx.lineTo(x + 25, y - 7); ctx.closePath(); ctx.fill(); // bico
+    ctx.fillStyle = "#0b0812";
+    ctx.fillRect(x + 8, y - 18, 15, 6); // óculos
+    ctx.fillRect(x + 2, y - 16, 7, 2);
+    ctx.strokeStyle = "#8a00ff"; ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.moveTo(x - 18, y - 4); ctx.quadraticCurveTo(x - 30, y - 16, x - 24, y - 24); ctx.stroke(); // rabo
+  }
+
+  function desenhar() {
+    desenharFundo();
+    feixes.forEach(function (f) {
+      var grad = ctx.createLinearGradient(f.x, CHAO - f.h, f.x, CHAO + 16);
+      grad.addColorStop(0, "rgba(57,255,20,0.95)"); grad.addColorStop(1, "rgba(57,255,20,0.25)");
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.moveTo(f.x + f.w / 2, CHAO - f.h); ctx.lineTo(f.x + f.w, CHAO + 16); ctx.lineTo(f.x, CHAO + 16);
+      ctx.closePath(); ctx.fill();
+    });
+    desenharGalinha();
+  }
+
+  function fimDeJogo() {
+    jogando = false;
+    if (pontos > recorde) {
+      recorde = pontos; recordeEl.textContent = recorde;
+      try { localStorage.setItem("lost-tokens-galinha-recorde", String(recorde)); } catch (e) {}
+      statusEl.textContent = "★ ABDUZIDA! mas com recorde novo: " + pontos + " pontos ★";
+    } else {
+      statusEl.textContent = "ABDUZIDA com " + pontos + " pontos. Ela volta no próximo vídeo.";
+    }
+    botao.textContent = "▶ FUGIR DE NOVO";
+  }
+
+  function passo() {
+    if (!jogando) return;
+    quadro++; pontos++;
+    if (pontos % 10 === 0) pontosEl.textContent = Math.floor(pontos / 10);
+    velocidade = 5 + pontos / 900;
+    galinha.vy += 0.85; galinha.y += galinha.vy;
+    if (galinha.y > CHAO) { galinha.y = CHAO; galinha.vy = 0; }
+    if (--proximo <= 0) {
+      feixes.push({ x: W + 10, w: 34 + Math.random() * 22, h: 44 + Math.random() * 42 });
+      proximo = 62 + Math.random() * 55 - Math.min(24, pontos / 220);
+    }
+    feixes.forEach(function (f) { f.x -= velocidade; });
+    feixes = feixes.filter(function (f) { return f.x + f.w > -10; });
+    for (var i = 0; i < feixes.length; i++) {
+      var f = feixes[i];
+      var dentroX = galinha.x + 14 > f.x + 6 && galinha.x - 14 < f.x + f.w - 6;
+      var dentroY = galinha.y + 12 > CHAO - f.h + 14;
+      if (dentroX && dentroY) { desenhar(); fimDeJogo(); return; }
+    }
+    desenhar();
+    requestAnimationFrame(passo);
+  }
+
+  function pular() {
+    if (!jogando) return;
+    if (galinha.y >= CHAO) galinha.vy = -13.5;
+  }
+  function comecar() {
+    pontos = 0; quadro = 0; velocidade = 5; feixes = []; proximo = 80;
+    galinha.y = CHAO; galinha.vy = 0;
+    pontosEl.textContent = "0"; statusEl.textContent = "";
+    jogando = true; botao.textContent = "★ PULAR ★";
+    requestAnimationFrame(passo);
+  }
+  botao.addEventListener("click", function () { jogando ? pular() : comecar(); });
+  canvas.addEventListener("pointerdown", function (e) { e.preventDefault(); jogando ? pular() : comecar(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.code === "Space" && jogando) { e.preventDefault(); pular(); }
+  });
+  desenhar();
+})();
