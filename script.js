@@ -253,12 +253,12 @@
       alt: "Saxofonista calmo tocando enquanto uma multidão hipnotizada olha para telas gigantes sob um OVNI",
       desc: "O mesmo saxofonista, calmo, tocando enquanto ao fundo a sociedade é distraída por alguma febre coletiva — lançamento de jogo, fila, tela gigante. Ele nunca olha para a câmera. A câmera é que fica desconfortável."
     },
-    corredor: {
-      titulo: "O CORREDOR",
-      tag: "terror surreal",
-      img: "assets/thumb-corredor-infinito.webp",
-      alt: "Corredor infinito de hotel antigo com portas vazando luz verde e uma galinha de óculos no meio",
-      desc: "Um corredor de hotel que não termina, portas vazando luz verde e uma galinha de óculos parada no meio, como se soubesse a saída e tivesse decidido não contar. Você já passou por essa porta. Você vai passar de novo."
+    badbaby: {
+      titulo: "BAD BABY",
+      tag: "série · sitcom do caos",
+      img: "assets/thumb-bad-baby.webp",
+      alt: "Leo, bebê de macacão amarelo segurando uma dentadura, no colo do vovô Nelson dormindo",
+      desc: "Leo tem cara de anjo e planos de vilão. A mãe sai rapidinho, o vovô Nelson dorme, e a casa vira território dele. Quando ela volta, ele é um anjinho. O vovô é que leva a bronca."
     },
     abducao: {
       titulo: "A ABDUÇÃO",
